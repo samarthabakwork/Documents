@@ -1,0 +1,61 @@
+E-Commerce System
+========================
+
+
+
+User Functionality:
+===================
+1)Register
+2)Login
+3)View Profile
+4)Update Profile 
+5)Delete Account
+--------------------
+Product Browsing
+1)Browse All Products
+2)Search Products
+3)View Product Details
+4)Browse Categories
+5)Products by Category
+-------------------------
+Cart Management
+1)Add to cart
+2)View Cart
+3)Update Quantity
+4)Remove from cart
+5)clear cart
+------------------------
+Orders
+1)Place Order
+2)View Order
+3)My Order History
+4)Cancer Order
+------------------------
+
+
+Admin Functionality
+=======================
+User Management 
+1)List all users
+2)Deactivate user
+3)Reactivate user
+3)Delete User
+-------------------------
+Product Management
+1)Create Product 
+2)Update Product
+3)Delete Product
+4)Update Stock
+-----------------------
+Category Management
+1)Create category
+2)update category 
+3)Delete category
+------------------------
+Order Management
+1)view all orders
+2)update order status
+3)view single order
+
+
+

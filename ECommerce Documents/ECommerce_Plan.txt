@@ -1,0 +1,67 @@
+User Service
+=================
+User
+=======
+GET /user/viewprofile
+PATCH /user/updateprofile
+DELETE /user/deleteaccount
+--------------------------------------
+Admin
+=======
+GET /admin/getallusers
+GET /admin/{id}/getuser
+PATCH /admin/{id}/deactivateuser 
+PATCH /admin/{id}/activateuser
+DELETE /admin/{id}/deleteuser
+=============================
+
+
+Product Service
+===================
+User 
+=======
+Browsing
+GET /products → View all products
+GET /products/search?q=keyword → Search products by keyword
+GET /products/{id} → View product details
+GET /categories/viewallcategories → View all categories
+GET /categories/{id}/products → View products by category
+---------------------------------
+Admin
+=======
+Product Management:-
+POST /admin/products/createproduct → Create a new product
+PUT /admin/products/updateproduct/{id} → Update product details
+DELETE /admin/products/{id} → Delete a product
+PATCH /admin/products/updatestock/{id} → Update product stock
+
+Category Management:-
+POST /admin/categories → Create a category
+PUT /admin/categories/{id} → Update category
+DELETE /admin/categories/{id} → Delete category
+
+======================================
+
+Order Service
+==============
+User
+=======
+Cart
+POST /cart/add → Add product to cart
+GET /cart → View cart items
+PUT /cart/update → Update product quantity in cart
+DELETE /cart/remove/{productId} → Remove item from cart
+DELETE /cart/clear → Clear entire cart
+
+Orders
+POST /orders/place → Place a new order
+GET /orders/{id} → View order details
+GET /orders/history → View user order history
+PATCH /orders/{id}/cancel → Cancel an order
+----------------------------------------
+Admin
+========
+Order Management
+GET /admin/orders → View all orders
+GET /admin/orders/{id} → View single order
+PATCH /admin/orders/{id}/status → Update order status (e.g., shipped, delivered)
